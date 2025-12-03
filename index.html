@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saksham Semwal | Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 42px; }
+    header p { margin-top: 10px; font-size: 20px; }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 { margin-top: 0; font-size: 28px; }
+
+    .skills span, .projects div {
+      display: inline-block;
+      background: #111;
+      color: #fff;
+      padding: 8px 14px;
+      margin: 6px;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: #111;
+      color: #fff;
+    }
+  </style>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+      transition: background 0.4s, color 0.4s;
+    }
+    header {
+      background: linear-gradient(135deg, #111, #444);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeDown 1s ease;
+    }
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    header h1 { margin: 0; font-size: 48px; }
+    header p { margin-top: 10px; font-size: 22px; }
+
+    .dark-mode {
+      background: #111;
+      color: #eee;
+    }
+
+    #toggleBtn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #111;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+    #toggleBtn:hover {
+      background: #333;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+      transform: translateY(30px);
+      opacity: 0;
+      animation: fadeUp 1s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    h2 { margin-top: 0; font-size: 30px; }
+
+    .skills span, .projects div {
+      display: inline-block;
+      background: #222;
+      color: #fff;
+      padding: 10px 15px;
+      margin: 6px;
+      border-radius: 6px;
+      font-size: 16px;
+      transition: transform 0.3s;
+    }
+
+    .skills span:hover, .projects div:hover {
+      transform: scale(1.08);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: #111;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Saksham Semwal</h1>
+    <p>MCA Student | Aspiring Developer</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hello! I'm Saksham Semwal, currently pursuing MCA. I am passionate about technology, UI/UX, and building user‑friendly digital experiences. I enjoy learning new tools and continuously improving my skills in front‑end development and design.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>UI/UX</span>
+      <span>Figma</span>
+      <span>Python</span>
+      <span>Data Science Basics</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+      <div><strong>Grocery Shopping App (UI/UX)</strong><br>Designed a modern grocery shopping application using Figma with user‑friendly flows and wireframes.</div>
+      <div><strong>E‑Commerce Website (MERN Stack)</strong><br>Built a full‑stack e‑commerce platform using MongoDB, Express.js, React.js, and Node.js.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Academic Achievements</h2>
+    <ul>
+      <li>Passed 10th from St. Gregorios School, Dwarka with <strong>75%</strong></li>
+      <li>Passed 12th from St. Gregorios School, Dwarka with <strong>86%</strong></li>
+      <li>Completed BCA from MERI College, GGSIPU Dwarka with <strong>8.01 CGPA</strong></li>
+      <li>Currently pursuing MCA (AI & ML) from <strong>KR Mangalam University, Gurgaon</strong></li>
+    </ul>
+  </section>
+
+  <footer>
+    © 2025 Saksham Semwal | Portfolio
+  </footer>
+  <button id="toggleBtn">Toggle Dark Mode</button>
+
+  <script>
+    const btn = document.getElementById('toggleBtn');
+    btn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+      btn.innerText = document.body.classList.contains('dark-mode') ? "Light Mode" : "Dark Mode";
+    });
+  </script>
+</body>
+</html>
